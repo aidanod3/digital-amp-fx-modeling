@@ -1,1 +1,1 @@
-# digital-amp-fx-modeling
+# digital-amp-fx-modeler
